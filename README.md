@@ -4,7 +4,7 @@
 
 ## Завантаження
 
-[Завантажити реліз r2](https://github.com/watchmananime/WITCH-ON-THE-HOLY-NIGHT-UK-TRANSLATION/releases/tag/2026-12-21-r2). У файлах релізу виберіть Windows-інсталятор `.exe`. Файл `.sha256` містить контрольну суму інсталятора.
+[Завантажити реліз r3](https://github.com/watchmananime/WITCH-ON-THE-HOLY-NIGHT-UK-TRANSLATION/releases/tag/2026-12-22-r3). У файлах релізу виберіть Windows-інсталятор `.exe`. Файл `.sha256` містить контрольну суму інсталятора.
 
 ## Встановлення
 
